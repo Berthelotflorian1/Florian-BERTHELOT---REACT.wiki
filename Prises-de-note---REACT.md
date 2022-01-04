@@ -155,8 +155,13 @@ const clickHandler = () => {
  
 
  
+PROJET EN GROUPE -> Yohann, Kévin, Florian
+Prévoir API, un formulaire, données sous forme de liste, utilisation du state,
+Bonus : filtre
+Fonction map a tester sur bin
 
-Formulaire : 
+Tableau -> two way data binding
+
 
 
  
