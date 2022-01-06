@@ -1,1 +1,1 @@
-Welcome to the Florian-BERTHELOT---REACT wiki!
+Ma prise de note pour cette semaine : https://github.com/Berthelotflorian1/Florian-BERTHELOT---REACT/wiki/Prises-de-note---REACT
