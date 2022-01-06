@@ -163,5 +163,10 @@ Fonction map a tester sur bin
 Tableau -> two way data binding
 
 
+react router
+
+V6 => si on a jamais utilisé React router
+
+
 
  
